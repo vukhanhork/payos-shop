@@ -1,0 +1,46 @@
+{
+  "orders": {
+    "6372536290158": {
+      "orderCode": 6372536290158,
+      "amount": 50000,
+      "localUserId": "id_cw2icig",
+      "username": "Vũ Quốc Khánh",
+      "paymentLinkId": "a8207abb0fb940bcbcddbd55227928da",
+      "checkoutUrl": "https://pay.payos.vn/web/a8207abb0fb940bcbcddbd55227928da",
+      "qrCode": "00020101021238590010A000000727012900069704180115V3CAS88934576920208QRIBFTTA53037045405500005802VN62270823CS3IQ9TICM3 NAP3629015863046BFD",
+      "status": "PENDING",
+      "createdAt": 1776372537107,
+      "qrExpiresAt": 1776373137107,
+      "raw": {
+        "bin": "970418",
+        "accountNumber": "V3CAS8893457692",
+        "accountName": "NGUYEN VAN QUAN",
+        "amount": 50000,
+        "description": "CS3IQ9TICM3 NAP36290158",
+        "orderCode": 6372536290158,
+        "currency": "VND",
+        "paymentLinkId": "a8207abb0fb940bcbcddbd55227928da",
+        "status": "PENDING",
+        "expiredAt": 1776373136,
+        "checkoutUrl": "https://pay.payos.vn/web/a8207abb0fb940bcbcddbd55227928da",
+        "qrCode": "00020101021238590010A000000727012900069704180115V3CAS88934576920208QRIBFTTA53037045405500005802VN62270823CS3IQ9TICM3 NAP3629015863046BFD"
+      },
+      "updatedAt": 1776373232786,
+      "amountPaid": 0,
+      "amountRemaining": 50000,
+      "paidAt": null,
+      "rawInfo": {
+        "id": "a8207abb0fb940bcbcddbd55227928da",
+        "orderCode": 6372536290158,
+        "amount": 50000,
+        "amountPaid": 0,
+        "amountRemaining": 50000,
+        "status": "EXPIRED",
+        "createdAt": "2026-04-17T03:48:56+07:00",
+        "transactions": [],
+        "canceledAt": null,
+        "cancellationReason": null
+      }
+    }
+  }
+}
